@@ -1,6 +1,6 @@
 {
   "name": "meilisearch-medical-synonyms",
-  "version": "1.2.126",
+  "version": "1.2.127",
   "description": "List of common medical terms to be used in a meilisearch index as a synonym list",
   "main": "build/index.js",
   "module": "build/index.es.mjs",
@@ -47,6 +47,6 @@
     "@semantic-release/github": "13.0.2",
     "@semantic-release/npm": "13.2.0",
     "@semantic-release/release-notes-generator": "15.0.1",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.3"
   }
 }
